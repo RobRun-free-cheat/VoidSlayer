@@ -10,9 +10,9 @@
 |------|------|
 | VoidSlayer.exe | [Download latest release](../../releases/latest) |
 
-> 1. Download VoidSlayer.exe from Releases
+> 1. Download VoidSlayer.rar from Releases
 > 2. Launch the game in windowed / borderless mode
-> 3. Run VoidSlayer.exe
+> 3. Run Main.exe
 > 4. Press INSERT to toggle the menu
 
 ---
@@ -34,16 +34,6 @@ VoidSlayer is a feature-rich third-party modification project for VoidSlayer.
 
 ---
 
-## 💾 Configuration System
-
-```text
-configs/
-├── default.cfg
-├── visual.cfg
-├── player.cfg
-└── custom.cfg
-```
-
-`VoidSlayer` · Updated: 2026-12-05
+`VoidSlayer`
 
 **Tags:** `voidslayer` `game-cheat` `cheat-menu` `imgui` `aimbot` `esp` `triggerbot` `game` `pc` `gaming`
